@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "116835104545",
+    "project_id": "trackai-new",
+    "storage_bucket": "trackai-new.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:116835104545:android:4ef3161a5f9c7711a9b060",
+        "android_client_info": {
+          "package_name": "com.example.trackai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_fBE5Be4pt9jOnOG5m9pJ21KaV15YBj0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
